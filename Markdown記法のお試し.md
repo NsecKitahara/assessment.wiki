@@ -1,5 +1,5 @@
-[参考元](https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa#file-markdown-cheatsheet-md)
-
+[参考1](https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa#file-markdown-cheatsheet-md)  
+[参考2](https://www.wakuwakubank.com/posts/861-git-markdown/)
 ## Header見出し
 先頭に#をレベルの数だけ記述します。
 
@@ -81,6 +81,10 @@ hoge
 
 [Google](https://www.google.co.jp/)
 
+## 斜体
+アスタリスク*もしくはアンダースコア_1個で文字列を囲みます。
+斜体は *このように* 表示されます
+
 ## 強調
 アスタリスク*もしくはアンダースコア_2個で文字列を囲みます。
 
@@ -108,3 +112,20 @@ hoge
 |:---|:---:|---:|
 |1 |2 |3 |
 |4 |5 |6 |
+
+## コード
+`三つで囲う
+```javascript
+let aaa = 1;
+console.log(a)
+```
+
+## 折り畳み
+detailタグを使う
+<details>
+<summary>xxx</summary>
+
+aaaaaaaaaaaaaaaaaaaaa  
+bbbbbbbbbbbbbbbbbbb  
+ccccccccccccccccccccc  
+</details>
