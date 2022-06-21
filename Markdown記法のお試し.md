@@ -77,7 +77,7 @@ hoge
 1. 番号付きリスト3
 
 ## Link リンク
-[表示文字](URL)でリンクに変換されます。
+`[表示文字](URL)`でリンクに変換されます。
 
 [Google](https://www.google.co.jp/)
 
