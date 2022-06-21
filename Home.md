@@ -23,4 +23,23 @@ piyo
 >> 多重引用
 
 ### Code コード
+`バッククオート` 3つ、あるいはダッシュ~３つで囲みます。
+
 ```print 'hoge'```
+~~~print 'hoge'~~~
+
+
+### pre 整形済みテキスト
+半角スペース4個もしくはタブで、コードブロックをpre表示できます
+
+    class Hoge
+        def hoge
+            print 'hoge'
+        end
+    end
+
+class Hoge
+    def hoge
+        print 'hoge'
+    end
+end
