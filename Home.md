@@ -28,6 +28,10 @@ piyo
 ```print 'hoge'```
 ~~~print 'hoge'~~~
 
+インラインコード
+`バッククオート` で単語を囲むとインラインコードになります。
+
+これは `インラインコード`です。
 
 ### pre 整形済みテキスト
 半角スペース4個もしくはタブで、コードブロックをpre表示できます
@@ -37,9 +41,3 @@ piyo
             print 'hoge'
         end
     end
-
-class Hoge
-    def hoge
-        print 'hoge'
-    end
-end
